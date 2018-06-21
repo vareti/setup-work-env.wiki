@@ -1,4 +1,4 @@
-"""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
+`"""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
 " Maintainer: 
 "       Amir Salihefendic
 "       http://amix.dk - amix@amix.dk
@@ -461,3 +461,4 @@ let g:tagbar_type_go = {
 
 nmap <F8> :TagbarToggle<CR>
 map <C-n> :NERDTreeToggle<CR>
+`
